@@ -1,0 +1,2 @@
+# Biopotenciales-Neuromusculares-EQUIPO1
+ENTREGA 2 — RESULTADOS PRELIMINARES EQUIPO 1 
